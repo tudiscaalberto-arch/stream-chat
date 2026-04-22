@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Camera + Chat</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- CAMERA -->
+<video id="video" autoplay muted playsinline></video>
+
+<!-- CHAT (FORCED SIMPLE TEST) -->
+<div id="chatBox">
+  <div id="messages"></div>
+  <input id="input" placeholder="Type message..." />
+</div>
+
+<!-- SOCKET + JS -->
+<script src="/socket.io/socket.io.js"></script>
+<script src="client.js"></script>
+
+</body>
+</html>
